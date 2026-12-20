@@ -78,8 +78,8 @@ Default config on a new field: label and button label follow the field label, hi
 1. Place the folder in your Constellation DX component project, for example under `src/components/`.
 2. Build and publish:
    ```
-   npm run buildComponent
-   npm run publishComponent
+   
+   npm run publish
    ```
 3. Create a True/False property, for example `.RefreshFlag`.
 4. On the form, set the field's display component to **Boolean button**.
